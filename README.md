@@ -6,3 +6,5 @@ $env:APP_URL="http://127.0.0.1:8502"
 
 Landing page: 
 http://127.0.0.1:5002
+
+https://snap-class-landing-one.vercel.app/
